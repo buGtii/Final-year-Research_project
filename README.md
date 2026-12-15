@@ -2,7 +2,7 @@
 
 # Phishing Website Detection Using Machine Learning and Explainable AI (SHAP)
 
-**Muhammad Faisal** (BSIT51F22S019) · **Shahzaib Malik** (BSIT51F22S048)
+**Muhammad Faisal** (BSIT51F22S019) · 
 
 Department of Information Technology, University of Sargodha
 Supervisor: **Miss Anum Naz**
