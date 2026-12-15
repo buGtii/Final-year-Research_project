@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Phishing Website Detection Using Machine Learning and Explainable AI (SHAP)"
+authors:
+  - family-names: "Faisal"
+    given-names: "Muhammad"
+  - family-names: "Malik"
+    given-names: "Shahzaib"
+type: software
+repository-code: "https://github.com/<your-username>/phishing-detection-xai"
+keywords: [phishing, XGBoost, SHAP, explainable AI, cybersecurity]
+license: MIT
