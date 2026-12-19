@@ -193,26 +193,6 @@ python src/main.py --data data/phishing.csv --target Result
 
 Outputs are written to `results/`: `metrics_table1.csv`, confusion matrices, ROC curves and SHAP summary/bar/dependence plots (300 dpi). The pipeline uses `random_state=42`; minor differences from Table 1 can occur depending on library versions and the tuning grid.
 
-## Repository structure
-
-```
-phishing-detection-xai/
-├── README.md
-├── LICENSE
-├── CITATION.cff
-├── requirements.txt
-├── data/                  # put the Kaggle CSV here (not committed)
-├── images/                # figures used in this README
-├── results/               # metrics + generated plots
-├── src/
-│   ├── main.py            # entry point (CLI)
-│   ├── data.py            # loading + preprocessing
-│   ├── models.py          # the 4 classifiers + tuning grids
-│   ├── evaluate.py        # metrics, confusion matrices, ROC curves
-│   └── explain.py         # SHAP analysis
-└── paper/overleaf/        # LaTeX source (IEEEtran) + figures + references
-```
-
 ## References
 
 1. M. Khonji, Y. Iraqi, and A. Jones, "Phishing detection: A literature survey," *IEEE Communications Surveys & Tutorials*, vol. 15, no. 4, pp. 2091–2121, 2013.
