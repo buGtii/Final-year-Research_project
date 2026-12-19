@@ -2,10 +2,9 @@
 
 # Phishing Website Detection Using Machine Learning and Explainable AI (SHAP)
 
-**Muhammad Faisal** (BSIT51F22S019) · **Shahzaib Malik** (BSIT51F22S048)
+**Muhammad Faisal** (BSIT51F22S019) 
 
 Department of Information Technology, University of Sargodha
-Supervisor: **Miss Anum Naz**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![XGBoost](https://img.shields.io/badge/Model-XGBoost-orange.svg)
@@ -234,7 +233,7 @@ phishing-detection-xai/
 
 ## Acknowledgements
 
-We thank our supervisor **Miss Anum Naz** for guidance and the Kaggle community for providing the dataset.
+I thank our supervisor **Sir Azhar Mushtaq** for guidance and the Kaggle community for providing the dataset.
 
 ## License
 
